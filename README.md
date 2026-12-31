@@ -1,6 +1,6 @@
 ### Hi, I'm Eyal
 
-> UX Designer at Vonage (part of Ericsson) · Tel Aviv
+> UX Designer at Vonage (part of Ericsson), Tel Aviv.
 
 I design B2B contact center products and build coded prototypes with AI, so PMs and engineers can click through an idea before it's built.
 
