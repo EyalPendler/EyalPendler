@@ -4,8 +4,6 @@
 
 I design B2B contact center products and build coded prototypes with AI, so PMs and engineers can click through an idea before it's built.
 
-### Now
-
 - Designing admin tools for Vonage Contact Center
 - Interviewing customers to find pain points
 - Prototyping in React and TypeScript with AI coding agents
@@ -16,4 +14,4 @@ I design B2B contact center products and build coded prototypes with AI, so PMs 
 
 ### Contact
 
-[eyalpendler.com](https://eyalpendler.com) · [LinkedIn](https://www.linkedin.com/in/eyalpendler/) · [e.pendler@gmail.com](mailto:e.pendler@gmail.com)
+[eyalpendler.com](https://eyalpendler.com) | [LinkedIn](https://www.linkedin.com/in/eyalpendler/) | [e.pendler@gmail.com](mailto:e.pendler@gmail.com)
